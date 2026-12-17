@@ -1,5 +1,5 @@
 
-# Definition of Done (DoD) Checklist
+# Definition of Done(DoD) Checklist
 
 Before submitting this Pull Request, ensure that all the following conditions are satisfied.
 
